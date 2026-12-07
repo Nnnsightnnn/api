@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T10:07:26.270Z",
+  "checkedAt": "2026-12-07T10:07:17.171Z",
   "results": [
     {
       "tracker": "liverpool-tracker",
@@ -7,8 +7,8 @@
       "status": 200,
       "ok": true,
       "parsed": true,
-      "commit": "14e9146",
-      "generatedAt": "2026-12-06T09:21:21.307Z",
+      "commit": "cc9be67",
+      "generatedAt": "2026-12-07T09:20:57.104Z",
       "ageHours": 0.8,
       "stale": false,
       "endpoints": [
@@ -44,8 +44,8 @@
       "status": 200,
       "ok": true,
       "parsed": true,
-      "commit": "24022d9",
-      "generatedAt": "2026-12-06T09:15:23.551Z",
+      "commit": "5ae59e7",
+      "generatedAt": "2026-12-07T09:15:00.832Z",
       "ageHours": 0.9,
       "stale": false,
       "endpoints": [
@@ -75,8 +75,8 @@
       "status": 200,
       "ok": true,
       "parsed": true,
-      "commit": "bf1aa18",
-      "generatedAt": "2026-12-06T09:44:41.307Z",
+      "commit": "ba36515",
+      "generatedAt": "2026-12-07T09:44:11.233Z",
       "ageHours": 0.4,
       "stale": false,
       "endpoints": [
@@ -106,8 +106,8 @@
       "status": 200,
       "ok": true,
       "parsed": true,
-      "commit": "82b0ef2",
-      "generatedAt": "2026-12-06T09:24:38.921Z",
+      "commit": "b0c15b8",
+      "generatedAt": "2026-12-07T09:26:41.614Z",
       "ageHours": 0.7,
       "stale": false,
       "endpoints": [
